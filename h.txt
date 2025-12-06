@@ -1,0 +1,436 @@
+local P = game:GetService("Players")
+local T = game:GetService("TweenService")
+local R = game:GetService("RunService")
+local U = game:GetService("UserInputService")
+local L = P.LocalPlayer
+local G = L:WaitForChild("PlayerGui")
+local C = workspace.CurrentCamera
+
+for _, g in pairs(G:GetChildren()) do
+    if g:IsA("ScreenGui") and (g.Name == "GradientGui" or g.Name == "Skibidisigkahoiivnsysuhs" or g:FindFirstChild("MainFrame")) then
+        g:Destroy()
+    end
+end
+
+task.wait(0.1)
+
+local S1 = Instance.new("ScreenGui")
+S1.Name = "GradientGui"
+S1.ResetOnSpawn = false
+S1.Parent = G
+
+local F1 = Instance.new("Frame")
+F1.Name = "MainFrame"
+F1.Size = UDim2.new(0, 50, 0, 50)
+F1.Position = UDim2.new(0, 10, 0, 10)
+F1.BackgroundColor3 = Color3.fromRGB(45, 45, 45)
+F1.BorderSizePixel = 0
+F1.ZIndex = 1
+F1.Parent = S1
+
+local R1 = Instance.new("UICorner")
+R1.CornerRadius = UDim.new(0, 12)
+R1.Parent = F1
+
+local B1 = Instance.new("UIStroke")
+B1.Color = Color3.fromRGB(255, 255, 255)
+B1.Thickness = 2.6
+B1.Parent = F1
+
+local I1 = Instance.new("UIGradient")
+I1.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+    ColorSequenceKeypoint.new(0.3, Color3.fromRGB(150, 150, 150)),
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+    ColorSequenceKeypoint.new(0.7, Color3.fromRGB(150, 150, 150)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+}
+I1.Rotation = 0
+I1.Parent = B1
+
+local T1 = Instance.new("TextButton")
+T1.Size = UDim2.new(1, 0, 1, 0)
+T1.BackgroundTransparency = 1
+T1.Text = "EQ"
+T1.TextColor3 = Color3.fromRGB(255, 255, 255)
+T1.TextSize = 18
+T1.Font = Enum.Font.GothamBold
+T1.TextXAlignment = Enum.TextXAlignment.Center
+T1.TextYAlignment = Enum.TextYAlignment.Center
+T1.ZIndex = 2
+T1.Parent = F1
+
+T:Create(I1, TweenInfo.new(3, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut, -1, false), {Rotation = 360}):Play()
+
+local O = G:FindFirstChild("cckakajhk")
+if O then O:Destroy() end
+
+local S2 = Instance.new("ScreenGui")
+S2.Name = "Skibidisigkahoiivnsysuhs"
+S2.ResetOnSpawn = false
+S2.Parent = G
+
+local F2 = Instance.new("Frame")
+F2.Size = UDim2.new(0, 400, 0, 300)
+F2.Position = UDim2.new(0.5, 0, 0.5, -15)
+F2.AnchorPoint = Vector2.new(0.5, 0.5)
+F2.BackgroundColor3 = Color3.fromRGB(25, 25, 35)
+F2.BorderSizePixel = 0
+F2.Parent = S2
+
+local R2 = Instance.new("UICorner", F2)
+R2.CornerRadius = UDim.new(0, 18)
+
+local B2 = Instance.new("UIStroke")
+B2.Color = Color3.fromRGB(255, 255, 255)
+B2.Thickness = 3
+B2.Parent = F2
+
+local I2 = Instance.new("UIGradient")
+I2.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+    ColorSequenceKeypoint.new(0.3, Color3.fromRGB(150, 150, 150)),
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+    ColorSequenceKeypoint.new(0.7, Color3.fromRGB(150, 150, 150)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+}
+I2.Rotation = 0
+I2.Parent = B2
+
+T:Create(I2, TweenInfo.new(6, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut, -1, false), {Rotation = 360}):Play()
+
+local T2 = Instance.new("TextLabel")
+T2.Size = UDim2.new(1, 0, 0, 35)
+T2.Position = UDim2.new(0, 0, 0, 5)
+T2.BackgroundTransparency = 1
+T2.Text = "Equinox Hub"
+T2.TextColor3 = Color3.fromRGB(255, 255, 255)
+T2.TextSize = 24
+T2.Font = Enum.Font.GothamBold
+T2.TextXAlignment = Enum.TextXAlignment.Center
+T2.Parent = F2
+
+local D1 = Instance.new("Frame")
+D1.Size = UDim2.new(1, -20, 0, 2)
+D1.Position = UDim2.new(0, 10, 0, 45)
+D1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+D1.BorderSizePixel = 0
+D1.Parent = F2
+
+local D2 = Instance.new("UIGradient")
+D2.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+    ColorSequenceKeypoint.new(0.2, Color3.fromRGB(80, 80, 80)),
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+    ColorSequenceKeypoint.new(0.8, Color3.fromRGB(80, 80, 80)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+}
+D2.Parent = D1
+
+local B3 = Instance.new("TextButton")
+B3.Size = UDim2.new(0, 30, 0, 30)
+B3.Position = UDim2.new(1, -35, 0, 5)
+B3.BackgroundColor3 = Color3.fromRGB(40, 40, 50)
+B3.Text = "✕"
+B3.TextColor3 = Color3.fromRGB(255, 255, 255)
+B3.TextScaled = true
+B3.Font = Enum.Font.GothamBold
+B3.Parent = F2
+
+local R3 = Instance.new("UICorner", B3)
+R3.CornerRadius = UDim.new(1, 0)
+
+local CB = nil
+local TC = {}
+
+local function CT(n, y)
+    local b = Instance.new("TextButton")
+    b.Size = UDim2.new(0, 110, 0, 35)
+    b.Position = UDim2.new(0, 5, 0, y)
+    b.BackgroundColor3 = Color3.fromRGB(40, 40, 50)
+    b.BackgroundTransparency = 0
+    b.Text = n
+    b.TextColor3 = Color3.fromRGB(255, 255, 255)
+    b.TextSize = 13
+    b.Font = Enum.Font.GothamBold
+    b.BorderSizePixel = 0
+    b.Parent = F2
+
+    local c = Instance.new("UICorner", b)
+    c.CornerRadius = UDim.new(0, 8)
+
+    b.MouseButton1Click:Connect(function()
+        if CB and CB ~= b then
+            T:Create(CB, TweenInfo.new(0.3), {
+                BackgroundColor3 = Color3.fromRGB(40, 40, 50),
+                BackgroundTransparency = 0
+            }):Play()
+            CB.TextColor3 = Color3.fromRGB(255, 255, 255)
+        end
+        
+        CB = b
+        T:Create(b, TweenInfo.new(0.3), {
+            BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+            BackgroundTransparency = 0.3
+        }):Play()
+        T:Create(b, TweenInfo.new(0.3), {
+            TextColor3 = Color3.fromRGB(0, 0, 0)
+        }):Play()
+        
+        for tn, c in pairs(TC) do
+            c.Visible = (tn == n)
+        end
+    end)
+    
+    return b
+end
+
+local BM = CT("Main", 55)
+local BS = CT("Settings", 100)
+local BE = CT("ESP", 145)
+local BI = CT("Info", 190)
+
+local D3 = Instance.new("Frame")
+D3.Size = UDim2.new(0, 2, 1, -65)
+D3.Position = UDim2.new(0, 120, 0, 55)
+D3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+D3.BorderSizePixel = 0
+D3.Parent = F2
+
+local D4 = Instance.new("UIGradient")
+D4.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+    ColorSequenceKeypoint.new(0.2, Color3.fromRGB(80, 80, 80)),
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+    ColorSequenceKeypoint.new(0.8, Color3.fromRGB(80, 80, 80)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+}
+D4.Rotation = 90
+D4.Parent = D3
+
+local CF = Instance.new("Frame")
+CF.Size = UDim2.new(0, 264, 1.03, -75)
+CF.Position = UDim2.new(0, 129, 0, 60)
+CF.BackgroundColor3 = Color3.fromRGB(15, 15, 25)
+CF.BorderSizePixel = 0
+CF.Parent = F2
+
+local R4 = Instance.new("UICorner", CF)
+R4.CornerRadius = UDim.new(0, 10)
+
+local function CTF(p, t, y, _)
+    local Tf = Instance.new("TextButton")
+    Tf.Size = UDim2.new(1, -20, 0, 35)
+    Tf.Position = UDim2.new(0, 10, 0, y)
+    Tf.BackgroundColor3 = Color3.fromRGB(41, 40, 54)
+    Tf.BorderSizePixel = 0
+    Tf.AutoButtonColor = false
+    Tf.Text = ""
+    Tf.Parent = p
+    
+    local c = Instance.new("UICorner", Tf)
+    c.CornerRadius = UDim.new(0, 5)
+    
+    local B = Instance.new("UIStroke")
+    B.Color = Color3.fromRGB(50, 50, 60)
+    B.Thickness = 3
+    B.Parent = Tf
+    
+    local Tl = Instance.new("TextLabel")
+    Tl.Size = UDim2.new(0.7, 0, 1, 0)
+    Tl.Position = UDim2.new(0, 10, 0, 0)
+    Tl.BackgroundTransparency = 1
+    Tl.Text = t
+    Tl.TextColor3 = Color3.fromRGB(255, 255, 255)
+    Tl.TextSize = 14
+    Tl.Font = Enum.Font.Gotham
+    Tl.TextXAlignment = Enum.TextXAlignment.Left
+    Tl.Parent = Tf
+    
+    local Tb = Instance.new("Frame")
+    Tb.Size = UDim2.new(0, 45, 0, 22)
+    Tb.Position = UDim2.new(1, -55, 0.5, -11)
+    Tb.BackgroundColor3 = Color3.fromRGB(60, 60, 70)
+    Tb.BorderSizePixel = 0
+    Tb.Parent = Tf
+    
+    local Rc = Instance.new("UICorner", Tb)
+    Rc.CornerRadius = UDim.new(1, 0)
+    
+    local Tc = Instance.new("Frame")
+    Tc.Size = UDim2.new(0, 16, 0, 16)
+    Tc.Position = UDim2.new(0, 3, 0.5, -8)
+    Tc.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    Tc.BorderSizePixel = 0
+    Tc.Parent = Tb
+    
+    local Cc = Instance.new("UICorner", Tc)
+    Cc.CornerRadius = UDim.new(1, 0)
+    
+    local I = false
+    
+    Tf.MouseButton1Click:Connect(function()
+        I = not I
+        
+        if I then
+            T:Create(Tb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(100, 200, 100)}):Play()
+            T:Create(Tc, TweenInfo.new(0.2), {Position = UDim2.new(1, -19, 0.5, -8)}):Play()
+            T:Create(B, TweenInfo.new(0.2), {Color = Color3.fromRGB(100, 200, 100)}):Play()
+        else
+            T:Create(Tb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(60, 60, 70)}):Play()
+            T:Create(Tc, TweenInfo.new(0.2), {Position = UDim2.new(0, 3, 0.5, -8)}):Play()
+            T:Create(B, TweenInfo.new(0.2), {Color = Color3.fromRGB(50, 50, 60)}):Play()
+        end
+    end)
+    
+    return Tf
+end
+
+local CM = Instance.new("ScrollingFrame")
+CM.Size = UDim2.new(1, 0, 1, 0)
+CM.BackgroundTransparency = 1
+CM.BorderSizePixel = 0
+CM.ScrollBarThickness = 4
+CM.ScrollBarImageColor3 = Color3.fromRGB(255, 255, 255)
+CM.CanvasSize = UDim2.new(0, 0, 0, 250)
+CM.Parent = CF
+TC["Main"] = CM
+
+local CS = Instance.new("ScrollingFrame")
+CS.Size = UDim2.new(1, 0, 1, 0)
+CS.BackgroundTransparency = 1
+CS.BorderSizePixel = 0
+CS.ScrollBarThickness = 4
+CS.ScrollBarImageColor3 = Color3.fromRGB(255, 255, 255)
+CS.CanvasSize = UDim2.new(0, 0, 0, 300)
+CS.Parent = CF
+CS.Visible = false
+TC["Settings"] = CS
+
+local CE = Instance.new("ScrollingFrame")
+CE.Size = UDim2.new(1, 0, 1, 0)
+CE.BackgroundTransparency = 1
+CE.BorderSizePixel = 0
+CE.Parent = CF
+CE.Visible = false
+TC["ESP"] = CE
+
+local CI = Instance.new("ScrollingFrame")
+CI.Size = UDim2.new(1, 0, 1, 0)
+CI.BackgroundTransparency = 1
+CI.BorderSizePixel = 0
+CI.Parent = CF
+CI.Visible = false
+TC["Info"] = CI
+
+local EL = Instance.new("TextLabel", CE)
+EL.Text = "ESP Features Coming Soon"
+EL.Size = UDim2.new(1, 0, 0, 30)
+EL.TextColor3 = Color3.fromRGB(150, 150, 150)
+EL.BackgroundTransparency = 1
+EL.Font = Enum.Font.Gotham
+
+local IL = Instance.new("TextLabel", CI)
+IL.Text = "Equinox Hub v2.0\nCombined with Sigma Features"
+IL.Size = UDim2.new(1, 0, 0, 50)
+IL.TextColor3 = Color3.fromRGB(150, 150, 150)
+IL.BackgroundTransparency = 1
+IL.Font = Enum.Font.Gotham
+
+CTF(CM, "Auto Steal", 10, nil)
+CTF(CM, "Infinite Jump", 55, nil)
+CTF(CM, "High Jump (Vector)", 100, nil)
+CTF(CM, "Aimbot (Click/Touch)", 145, nil)
+
+CTF(CS, "Destroy Sentry", 10, nil)
+CTF(CS, "Speed Boost", 55, nil)
+CTF(CS, "Base Xray (Countdown)", 100, nil)
+CTF(CS, "Anti-Ragdoll Float", 145, nil)
+
+local O = false
+
+local function FI()
+    F2.Visible = true
+    T:Create(F2, TweenInfo.new(0.25), {BackgroundTransparency = 0}):Play()
+    T:Create(T2, TweenInfo.new(0.25), {TextTransparency = 0}):Play()
+    T:Create(B3, TweenInfo.new(0.25), {BackgroundTransparency = 0, TextTransparency = 0}):Play()
+    T:Create(D3, TweenInfo.new(0.25), {BackgroundTransparency = 0}):Play()
+    T:Create(D1, TweenInfo.new(0.25), {BackgroundTransparency = 0}):Play()
+    T:Create(CF, TweenInfo.new(0.25), {BackgroundTransparency = 0}):Play()
+    
+    local s = F2:FindFirstChildOfClass("UIStroke")
+    if s then T:Create(s, TweenInfo.new(0.25), {Transparency = 0}):Play() end
+
+    for _, c in pairs(F2:GetChildren()) do
+        if c:IsA("TextButton") and c.Name ~= "✕" then 
+            T:Create(c, TweenInfo.new(0.25), {BackgroundTransparency = 0, TextTransparency = 0}):Play()
+        end
+    end
+    
+    for _, c in pairs(TC) do
+        if c.Visible then
+            for _, k in pairs(c:GetChildren()) do
+                if k:IsA("TextButton") then
+                    T:Create(k, TweenInfo.new(0.25), {BackgroundTransparency = 0}):Play()
+                    local cs = k:FindFirstChildOfClass("UIStroke")
+                    if cs then T:Create(cs, TweenInfo.new(0.25), {Transparency = 0}):Play() end
+                end
+            end
+        end
+    end
+end
+
+local function FO()
+    T:Create(F2, TweenInfo.new(0.25), {BackgroundTransparency = 1}):Play()
+    T:Create(T2, TweenInfo.new(0.25), {TextTransparency = 1}):Play()
+    T:Create(B3, TweenInfo.new(0.25), {BackgroundTransparency = 1, TextTransparency = 1}):Play()
+    T:Create(D3, TweenInfo.new(0.25), {BackgroundTransparency = 1}):Play()
+    T:Create(D1, TweenInfo.new(0.25), {BackgroundTransparency = 1}):Play()
+    T:Create(CF, TweenInfo.new(0.25), {BackgroundTransparency = 1}):Play()
+
+    local s = F2:FindFirstChildOfClass("UIStroke")
+    if s then T:Create(s, TweenInfo.new(0.25), {Transparency = 1}):Play() end
+
+    for _, c in pairs(F2:GetChildren()) do
+        if c:IsA("TextButton") and c.Name ~= "✕" then
+            T:Create(c, TweenInfo.new(0.25), {BackgroundTransparency = 1, TextTransparency = 1}):Play()
+        end
+    end
+    
+    for _, c in pairs(TC) do
+        for _, k in pairs(c:GetChildren()) do
+            if k:IsA("TextButton") then
+                T:Create(k, TweenInfo.new(0.25), {BackgroundTransparency = 1}):Play()
+                local cs = k:FindFirstChildOfClass("UIStroke")
+                if cs then T:Create(cs, TweenInfo.new(0.25), {Transparency = 1}):Play() end
+            end
+        end
+    end
+
+    task.wait(0.25)
+    F2.Visible = false
+end
+
+F2.Visible = false
+
+T1.MouseButton1Click:Connect(function()
+    if O then
+        FO()
+        T:Create(F1, TweenInfo.new(0.25), {BackgroundColor3 = Color3.fromRGB(45, 45, 45), BackgroundTransparency = 0}):Play()
+        T:Create(T1, TweenInfo.new(0.25), {TextColor3 = Color3.fromRGB(255, 255, 255)}):Play()
+    else
+        FI()
+        T:Create(F1, TweenInfo.new(0.25), {BackgroundColor3 = Color3.fromRGB(200, 200, 200), BackgroundTransparency = 0.3}):Play()
+        T:Create(T1, TweenInfo.new(0.25), {TextColor3 = Color3.fromRGB(0, 0, 0)}):Play()
+    end
+    O = not O
+end)
+
+B3.MouseButton1Click:Connect(function()
+    FO()
+    O = false
+    T:Create(F1, TweenInfo.new(0.25), {BackgroundColor3 = Color3.fromRGB(45, 45, 45), BackgroundTransparency = 0}):Play()
+    T:Create(T1, TweenInfo.new(0.25), {TextColor3 = Color3.fromRGB(255, 255, 255)}):Play()
+end)
+
+BM.MouseButton1Click()
